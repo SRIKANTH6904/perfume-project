@@ -1,0 +1,155 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: 'Times New Roman', Times, serif;
+    box-sizing: border-box;
+}
+a{
+text-decoration: none;
+color: black;
+}
+.navbar{
+    background-color:wheat;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.logo p{
+    margin-right: 250px;
+    font-size: x-large;
+    text-transform: uppercase;
+}
+li{
+ list-style: none
+}
+.nav-link{
+    padding: 20px;
+    display: flex;
+    gap: 30px;
+    margin-left: 300px;
+}
+.nav-link :hover{
+    cursor: pointer;
+    color: red;
+    background-color: whitesmoke;
+    backface-visibility:unset;
+}
+.search{
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.search input{
+    width: 73%;
+    border-radius:10px;
+    border: solid black;
+    padding: 15px;
+}
+.heading h1{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+.Products{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    border: 3px solid black;
+    padding: 0px;
+    width: 320px;
+    border-radius: 10px;
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.box p{
+    color: black;
+    letter-spacing: 1px;
+    font-weight: inherit;
+    text-align: justify;
+    text-indent: 2em;
+}
+.boxone{
+    border: 3px solid black;
+    padding: 0px;
+    width: 320px;
+    border-radius: 10px;
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.boxone p {
+    color: black;
+    letter-spacing: 1px;
+    font-weight: inherit;
+    text-align: justify;
+    text-indent: 2em;
+}
+.boxtwo{
+    border: 3px solid black;
+    width: 320px;
+    border-radius: 10px;
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.boxtwo p{
+    color: black;
+    letter-spacing: 1px;
+    font-weight: inherit;
+    text-align: justify;
+    text-indent: 2em;
+}
+.About h1{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+.About p{
+    text-align: justify;
+    letter-spacing: 1px;
+    font-weight: inherit;
+    text-indent: 2em;
+}
+.footer{
+    background-color: black;
+    color: white;
+    margin-top:30px ;
+}
+.footer h2{
+    display: flex;
+    justify-content: center;
+    font-weight: bolder;
+    padding: 10px;
+}
+.footer h3{
+    padding: 5px;
+    display: flex;
+    justify-content: center;
+    font-weight: inherit;
+}
+.footer p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.footerpg p{
+    margin-top: 10px;
+    display: flex;
+    justify-content:center;
+    text-align: justify;
+    text-indent: 2em;
+    font-weight: inherit;
+    letter-spacing: 1px;
+}
